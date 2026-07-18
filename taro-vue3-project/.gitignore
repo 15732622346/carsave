@@ -1,0 +1,48 @@
+# 构建输出
+dist/
+deploy_versions/
+.temp/
+.rn_temp/
+
+# 依赖
+node_modules/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# SWC
+.swc/
+
+# 本地环境变量
+*.local
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+logs/
+
+# 编辑器和IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 缓存
+.cache/
+.eslintcache
+
+# 运行时数据
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Taro特定
+.taro_cache/

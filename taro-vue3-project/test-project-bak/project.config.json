@@ -1,0 +1,15 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "taro-vue3-project",
+  "description": "carsave_taro",
+  "appid": "touristappid",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "enhance": false,
+    "compileHotReLoad": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}

@@ -1,0 +1,5 @@
+.index {
+  padding-bottom: 120rpx; /* 为自定义TabBar预留空间 */
+  min-height: 100vh;
+  box-sizing: border-box;
+}

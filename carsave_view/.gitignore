@@ -1,0 +1,46 @@
+# 微信小程序上传密钥
+private.wx68ad034bd0311f8b.key 
+
+# 依赖
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 构建输出
+dist/
+build/
+.temp/
+.cache/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# 编辑器和IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+logs/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 微信开发者工具
+.swan/
+.tina/
+
+# 其他
+*.pid
+*.seed
+*.pid.lock
